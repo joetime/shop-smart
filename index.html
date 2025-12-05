@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Scan & Organize Grocery Lists</title>
+    <meta name="description" content="Scan handwritten grocery lists, auto-categorize items, and shop with confidence." />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Grocery Ops</p>
+          <h1>Scan &amp; Organize</h1>
+          <p class="subtitle">Upload your handwritten list and shop aisle-by-aisle.</p>
+        </div>
+        <button id="logout-btn" class="ghost-btn" type="button" aria-live="polite">
+          Sign out
+        </button>
+      </header>
+
+      <section class="auth-pill" data-auth-summary>
+        Signed out · tap to unlock your smart list
+      </section>
+
+      <main class="content">
+        <section class="upload-card" aria-label="Upload grocery list">
+          <div class="upload-card__header">
+            <div>
+              <p class="eyebrow">Step 1</p>
+              <h2>Snap or upload</h2>
+            </div>
+            <span class="pill"><span class="pill__dot pill__dot--live"></span>Instant scan</span>
+          </div>
+          <label class="upload-target" for="photo-input">
+            <input id="photo-input" name="photo" type="file" accept="image/*" capture="environment" hidden />
+            <div class="upload-target__body">
+              <div class="upload-target__icon" aria-hidden="true">📷</div>
+              <p>
+                Tap to open your camera or photo library. The scan begins as soon as the photo is selected.
+              </p>
+              <p class="upload-target__hint">PNG · JPG · HEIC</p>
+            </div>
+          </label>
+          <div class="upload-preview" hidden>
+            <img id="preview-img" alt="Uploaded grocery list preview" />
+          </div>
+        </section>
+
+        <section class="scan-status" data-scan-status hidden>
+          <p class="scan-status__text">Ready to scan</p>
+          <div class="progress">
+            <div class="progress__bar" style="width: 0%"></div>
+          </div>
+        </section>
+
+        <section class="list-panel" aria-live="polite">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Smart checklist</p>
+              <h2>Your organized aisles</h2>
+            </div>
+            <button id="reset-btn" class="ghost-btn" type="button">Clear list</button>
+          </div>
+          <div class="empty-state" data-empty-state>
+            <p>No items yet.</p>
+            <p class="muted">Scan a photo to build your grocery run.</p>
+          </div>
+          <div id="list-root" class="list-root"></div>
+        </section>
+      </main>
+    </div>
+
+    <div class="auth-overlay" data-auth-overlay>
+      <div class="auth-card">
+        <p class="eyebrow">Secure access</p>
+        <h2>Sign in to your pantry</h2>
+        <p class="muted">Use your email and the store passcode to unlock your synced checklist.</p>
+        <form id="auth-form" class="auth-form">
+          <label>
+            <span>Email</span>
+            <input id="auth-email" type="email" required placeholder="you@email.com" autocomplete="email" />
+          </label>
+          <label>
+            <span>Store passcode</span>
+            <input id="auth-passcode" type="password" inputmode="text" required placeholder="SHOPSMART" autocomplete="off" />
+          </label>
+          <button type="submit" class="primary-btn">Sign in</button>
+          <p class="muted auth-form__hint">Hint: passcode is SHOPSMART</p>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

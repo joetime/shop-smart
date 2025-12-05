@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Grocery icon">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f7bff" />
+      <stop offset="100%" stop-color="#44c5ff" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#grad)" />
+  <path d="M36 32h56a4 4 0 0 1 4 4v8H32v-8a4 4 0 0 1 4-4z" fill="#fff" opacity="0.8" />
+  <rect x="28" y="44" width="72" height="60" rx="10" fill="#fff" />
+  <path d="M44 48v48M64 48v48M84 48v48" stroke="#e1e4f2" stroke-width="4" stroke-linecap="round" />
+  <path d="M38 64h14M38 80h14" stroke="#2f7bff" stroke-width="5" stroke-linecap="round" />
+  <circle cx="88" cy="72" r="12" fill="#f2f8ff" stroke="#2f7bff" stroke-width="4" />
+  <path d="M82 72l4 4 8-8" stroke="#2f7bff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#4CAF50">
+    <title>Grocery List Scanner</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <!-- Auth Screen -->
+    <div id="authScreen" class="screen">
+        <div class="auth-container">
+            <h1>Grocery List Scanner</h1>
+            <div class="auth-form">
+                <input type="text" id="usernameInput" placeholder="Username" autocomplete="username">
+                <input type="password" id="passwordInput" placeholder="Password" autocomplete="current-password">
+                <button id="loginBtn" class="btn btn-primary">Login</button>
+                <button id="signupBtn" class="btn btn-secondary">Sign Up</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App Screen -->
+    <div id="appScreen" class="screen hidden">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <h2>My Grocery List</h2>
+                <div class="header-actions">
+                    <button id="resetBtn" class="icon-btn" title="Clear List">🗑️</button>
+                    <button id="logoutBtn" class="icon-btn" title="Logout">👤</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <input type="file" id="fileInput" accept="image/*" capture="environment" class="hidden">
+            <button id="uploadBtn" class="upload-btn">
+                <span class="upload-icon">📷</span>
+                <span class="upload-text">Take Photo or Upload</span>
+            </button>
+            <div id="imagePreview" class="image-preview hidden"></div>
+            <div id="scanningIndicator" class="scanning-indicator hidden">
+                <div class="spinner"></div>
+                <p>Scanning your list...</p>
+            </div>
+        </section>
+
+        <!-- Grocery List -->
+        <main class="grocery-list-container">
+            <div id="emptyState" class="empty-state">
+                <p>📝 Upload a photo of your grocery list to get started!</p>
+            </div>
+            <div id="groceryList" class="grocery-list hidden"></div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

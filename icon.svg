@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="#4CAF50"/>
+  
+  <!-- Shopping cart outline -->
+  <path d="M180 380C194.36 380 206 391.64 206 406C206 420.36 194.36 432 180 432C165.64 432 154 420.36 154 406C154 391.64 165.64 380 180 380Z" fill="white"/>
+  <path d="M340 380C354.36 380 366 391.64 366 406C366 420.36 354.36 432 340 432C325.64 432 314 420.36 314 406C314 391.64 325.64 380 340 380Z" fill="white"/>
+  <path d="M404 100H132L118 140H390L368 300H160L108 80H60" stroke="white" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- Checkmark -->
+  <path d="M180 200L230 260L330 160" stroke="white" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

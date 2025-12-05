@@ -1,0 +1,125 @@
+.grocery-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--background);
+  border-radius: 8px;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.grocery-item:hover {
+  background: #f0f0f0;
+  border-color: var(--border);
+}
+
+.grocery-item.checked {
+  opacity: 0.6;
+}
+
+.item-checkbox {
+  flex-shrink: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  transition: all 0.2s;
+}
+
+.checkbox.checked {
+  background: var(--confidence-high);
+  border-color: var(--confidence-high);
+}
+
+.checkmark {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.item-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.item-text {
+  font-size: 16px;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.grocery-item.checked .item-text {
+  text-decoration: line-through;
+  color: var(--checked);
+}
+
+.item-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.confidence-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.confidence-badge.high {
+  background: #e8f5e9;
+  color: var(--confidence-high);
+}
+
+.confidence-badge.medium {
+  background: #fff3e0;
+  color: var(--confidence-medium);
+}
+
+.confidence-badge.low {
+  background: #ffebee;
+  color: var(--confidence-low);
+}
+
+.item-remove {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #ffebee;
+  color: #c62828;
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  padding: 0;
+}
+
+.item-remove:hover {
+  background: #ffcdd2;
+  transform: scale(1.1);
+}
+
+.item-remove:active {
+  transform: scale(0.95);
+}
